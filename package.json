@@ -1,0 +1,48 @@
+{
+  "name": "deck-skill",
+  "version": "1.0.0",
+  "description": "Turn a Markdown outline, talk notes, or a short article into a designed 16:9 slide deck.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alicmer/deck-skill.git"
+  },
+  "homepage": "https://github.com/Alicmer/deck-skill",
+  "bugs": {
+    "url": "https://github.com/Alicmer/deck-skill/issues"
+  },
+  "bin": {
+    "deck-skill": "./bin/deck-skill.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "fonts",
+    "examples",
+    "references",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "render": "node ./bin/deck-skill.js render",
+    "demo": "node ./scripts/demo.mjs",
+    "gallery": "node ./scripts/gallery.mjs",
+    "check": "node ./scripts/check.mjs",
+    "test": "node --test test/*.test.js && node ./scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "slides",
+    "presentation",
+    "deck",
+    "agent-skill",
+    "markdown"
+  ],
+  "dependencies": {
+    "puppeteer-core": "^24.15.0"
+  }
+}
